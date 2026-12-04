@@ -58,7 +58,7 @@ redirect_from:
 
 I am a PhD student jointly affiliated with [Fudan University](https://www.fudan.edu.cn/) and the [Shanghai Innovation Institute](https://www.sii.edu.cn/), working at [OpenDriveLab](https://www.opendrivelab.com/) under the supervision of [Prof. Hongyang Li](https://lihongyang.info/).
 
-My research interests center on **Humanoid Loco-Manipulation** and **Human Data Scaling**. Always happy to chat and exchange ideas — feel free to drop me an email.
+My research interests center on **human data transfer & scaling**. Always happy to chat and exchange ideas — feel free to drop me an email.
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉 Joined **GenRobot.AI (简智机器人)** as a Research Intern for research on human data transfer and scaling.
@@ -250,7 +250,7 @@ Two tracks — **Manipulation** and **World Model** — attracting 300+ teams wo
 
 我是[复旦大学](https://www.fudan.edu.cn/)与[上海创智学院](https://www.sii.edu.cn/)联合培养博士生，目前在 [OpenDriveLab](https://www.opendrivelab.com/) 从事研究工作，导师为[李弘扬教授](https://lihongyang.info/)。
 
-我的研究方向聚焦于**人形机器人移动操作**与**人类数据规模化**。欢迎通过邮件交流讨论。
+我的研究方向聚焦于**人类数据的迁移与规模化**。欢迎通过邮件交流讨论。
 
 # 🔥 最新动态
 - *2026.12*: &nbsp;🎉 加入**简智机器人（GenRobot.AI）**担任研究实习生，研究人类数据的迁移与规模化。
