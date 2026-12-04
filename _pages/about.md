@@ -230,7 +230,7 @@ Two tracks — **Manipulation** and **World Model** — attracting 300+ teams wo
 
 
 # 💻 Research Experience
-- *Present*, **GenRobot (简智机器人)**, Research Intern. Research focus: human data transfer and scaling.
+- *Present*, [GenRobot (简智机器人)](https://cn.genrobot.com/), Research Intern. <img src='images/logos/genrobot.png' alt='GenRobot AI' style='width:76px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.10 - Present*, [ABot-M, Alibaba](https://github.com/amap-cvlab/ABot-Manipulation), Research Intern. <img src='images/logos/amap-plane.ico' alt='Amap' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.02 - 2026.09*, [Tongyi Lab, Alibaba (通义实验室)](https://tongyi.aliyun.com/), Research Intern. <img src='images/logos/tongyi.svg' style='height:32px;vertical-align:middle;margin-left:6px'>
 - *2025.12 - 2026.01*, [KAI (超维动力)](https://www.kinetixai.tech/), Research Intern. <img src='images/logos/kai.svg' style='height:20px;vertical-align:middle;margin-left:6px;filter:invert(1)'>
@@ -422,7 +422,7 @@ Modi Shi<sup>\*</sup>, Li Chen<sup>\*</sup>, **Jin Chen**<sup>\*</sup>, Yuxiang 
 
 
 # 💻 研究经历
-- *目前*, **简智机器人**，研究实习生。研究方向：人类数据的迁移与规模化。
+- *至今*, [简智机器人](https://cn.genrobot.com/)，研究实习生。 <img src='images/logos/genrobot.png' alt='GenRobot AI' style='width:76px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.10 - 至今*, [阿里巴巴 ABot-M](https://github.com/amap-cvlab/ABot-Manipulation), 研究实习生。 <img src='images/logos/amap-plane.ico' alt='高德' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.02 - 2026.09*, [阿里巴巴通义实验室](https://tongyi.aliyun.com/), 研究实习生。 <img src='images/logos/tongyi.svg' style='height:32px;vertical-align:middle;margin-left:6px'>
 - *2025.12 - 2026.01*, [KAI（超维动力）](https://www.kinetixai.tech/), 研究实习生。 <img src='images/logos/kai.svg' style='height:20px;vertical-align:middle;margin-left:6px;filter:invert(1)'>
