@@ -61,7 +61,7 @@ I am a PhD student jointly affiliated with [Fudan University](https://www.fudan.
 My research interests center on **Humanoid Loco-Manipulation** and **Human Data Scaling**. Always happy to chat and exchange ideas — feel free to drop me an email.
 
 # 🔥 News
-- 🎉 Joined **GenRobot.AI (简智机器人)** as a Research Intern to study human data transfer and scaling.
+- *2026.12*: &nbsp;🎉 Joined **GenRobot.AI (简智机器人)** as a Research Intern to study human data transfer and scaling.
 - *2026.10*: &nbsp;📢 **λ₀** technical report is on arXiv!
 - *2026.09*: &nbsp;📢 **EgoHumanoid-V2** is on arXiv!
 - *2026.05*: &nbsp;🎉 **EgoHumanoid** is accepted by **RSS 2026** and fully open-sourced!
@@ -230,7 +230,7 @@ Two tracks — **Manipulation** and **World Model** — attracting 300+ teams wo
 
 
 # 💻 Research Experience
-- *Present*, [GenRobot.AI (简智机器人)](https://cn.genrobot.com/), Research Intern. <img src='images/logos/genrobot.png' alt='GenRobot.AI' style='width:28px;height:28px;object-fit:contain;vertical-align:middle;margin-left:6px'>
+- *2026.12 - Present*, [GenRobot.AI (简智机器人)](https://cn.genrobot.com/), Research Intern. <img src='images/logos/genrobot-g.png' alt='GenRobot.AI' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.10 - 2026.11*, [ABot-M, Alibaba](https://github.com/amap-cvlab/ABot-Manipulation), Research Intern. <img src='images/logos/amap-plane.ico' alt='Amap' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.02 - 2026.09*, [Tongyi Lab, Alibaba (通义实验室)](https://tongyi.aliyun.com/), Research Intern. <img src='images/logos/tongyi.svg' style='height:32px;vertical-align:middle;margin-left:6px'>
 - *2025.12 - 2026.01*, [KAI (超维动力)](https://www.kinetixai.tech/), Research Intern. <img src='images/logos/kai.svg' style='height:20px;vertical-align:middle;margin-left:6px;filter:invert(1)'>
@@ -253,7 +253,7 @@ Two tracks — **Manipulation** and **World Model** — attracting 300+ teams wo
 我的研究方向聚焦于**人形机器人移动操作**与**人类数据规模化**。欢迎通过邮件交流讨论。
 
 # 🔥 最新动态
-- 🎉 加入**简智机器人（GenRobot.AI）**担任研究实习生，研究人类数据的迁移与规模化。
+- *2026.12*: &nbsp;🎉 加入**简智机器人（GenRobot.AI）**担任研究实习生，研究人类数据的迁移与规模化。
 - *2026.10*: &nbsp;📢 **λ₀** 技术报告发布于 arXiv！
 - *2026.09*: &nbsp;📢 **EgoHumanoid-V2** 发布于 arXiv！
 - *2026.05*: &nbsp;🎉 **EgoHumanoid** 被 **RSS 2026** 接收并完整开源。
@@ -422,7 +422,7 @@ Modi Shi<sup>\*</sup>, Li Chen<sup>\*</sup>, **Jin Chen**<sup>\*</sup>, Yuxiang 
 
 
 # 💻 研究经历
-- *至今*, [简智机器人（GenRobot.AI）](https://cn.genrobot.com/)，研究实习生。 <img src='images/logos/genrobot.png' alt='GenRobot.AI' style='width:28px;height:28px;object-fit:contain;vertical-align:middle;margin-left:6px'>
+- *2026.12 - 至今*, [简智机器人（GenRobot.AI）](https://cn.genrobot.com/)，研究实习生。 <img src='images/logos/genrobot-g.png' alt='GenRobot.AI' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.10 - 2026.11*, [阿里巴巴 ABot-M](https://github.com/amap-cvlab/ABot-Manipulation), 研究实习生。 <img src='images/logos/amap-plane.ico' alt='高德' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.02 - 2026.09*, [阿里巴巴通义实验室](https://tongyi.aliyun.com/), 研究实习生。 <img src='images/logos/tongyi.svg' style='height:32px;vertical-align:middle;margin-left:6px'>
 - *2025.12 - 2026.01*, [KAI（超维动力）](https://www.kinetixai.tech/), 研究实习生。 <img src='images/logos/kai.svg' style='height:20px;vertical-align:middle;margin-left:6px;filter:invert(1)'>
