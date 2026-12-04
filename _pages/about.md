@@ -61,7 +61,7 @@ I am a PhD student jointly affiliated with [Fudan University](https://www.fudan.
 My research interests center on **Humanoid Loco-Manipulation** and **Human Data Scaling**. Always happy to chat and exchange ideas — feel free to drop me an email.
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉 Joined **GenRobot.AI (简智机器人)** as a Research Intern to conduct research on human data transfer and scaling.
+- *2026.12*: &nbsp;🎉 Joined **GenRobot.AI (简智机器人)** as a Research Intern for research on human data transfer and scaling.
 - *2026.10*: &nbsp;📢 **λ₀** technical report is on arXiv!
 - *2026.09*: &nbsp;📢 **EgoHumanoid-V2** is on arXiv!
 - *2026.05*: &nbsp;🎉 **EgoHumanoid** is accepted by **RSS 2026** and fully open-sourced!
