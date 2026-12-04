@@ -61,6 +61,7 @@ I am a PhD student jointly affiliated with [Fudan University](https://www.fudan.
 My research interests center on **Humanoid Loco-Manipulation** and **Human Data Scaling**. Always happy to chat and exchange ideas — feel free to drop me an email.
 
 # 🔥 News
+- 🎉 Joined **GenRobot (简智机器人)** as a Research Intern to study human data transfer and scaling.
 - *2026.10*: &nbsp;📢 **λ₀** technical report is on arXiv!
 - *2026.09*: &nbsp;📢 **EgoHumanoid-V2** is on arXiv!
 - *2026.05*: &nbsp;🎉 **EgoHumanoid** is accepted by **RSS 2026** and fully open-sourced!
@@ -210,105 +211,6 @@ Modi Shi<sup>\*</sup>, Li Chen<sup>\*</sup>, **Jin Chen**<sup>\*</sup>, Yuxiang 
 </div>
 
 
-# 🎬 Demos
-
-<style>
-.demo-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 34px;
-  row-gap: 30px;
-  margin: 1rem auto 2rem;
-  width: 90%;
-  max-width: 960px;
-}
-
-.demo-item {
-  display: block;
-  width: 100%;
-  margin: 0;
-  padding: 10px;
-  background: #fafafa;
-  border: 1px solid #e8e8e8;
-  border-radius: 8px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
-}
-
-.demo-video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: #111;
-  border-radius: 6px;
-  border: 1px solid #ddd;
-  object-fit: cover;
-}
-
-.demo-caption {
-  display: block;
-  flex: 0 0 100%;
-  width: 100%;
-  max-width: 100%;
-  margin-bottom: 9px;
-  color: #333;
-  font-size: 1.02rem;
-  font-weight: 700;
-  line-height: 1.35;
-  text-align: center !important;
-}
-
-.demo-caption::after {
-  content: "";
-  display: block;
-  width: 32px;
-  height: 2px;
-  margin: 6px auto 0;
-  background: #b9b9b9;
-  border-radius: 2px;
-}
-
-@media (max-width: 640px) {
-  .demo-grid {
-    grid-template-columns: 1fr;
-    width: 100%;
-    max-width: 100%;
-    row-gap: 22px;
-  }
-
-  .demo-item {
-    padding: 8px;
-  }
-}
-</style>
-
-<div class="demo-grid">
-  <figure class="demo-item">
-    <figcaption class="demo-caption">Throwing Trash</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/throw-trash.jpg">
-      <source src="images/demos/throw-trash.mp4" type="video/mp4">
-    </video>
-  </figure>
-  <figure class="demo-item">
-    <figcaption class="demo-caption">Pushing Chair</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/push-chair.jpg">
-      <source src="images/demos/push-chair.mp4" type="video/mp4">
-    </video>
-  </figure>
-  <figure class="demo-item">
-    <figcaption class="demo-caption">Picking Plush Toy</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/pick-plush.jpg">
-      <source src="images/demos/pick-plush.mp4" type="video/mp4">
-    </video>
-  </figure>
-  <figure class="demo-item">
-    <figcaption class="demo-caption">Closing Laptop</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/close-laptop.jpg">
-      <source src="images/demos/close-laptop.mp4" type="video/mp4">
-    </video>
-  </figure>
-</div>
-
-
 # 🎯 Academic Services
 
 <div class='paper-box'>
@@ -328,6 +230,7 @@ Two tracks — **Manipulation** and **World Model** — attracting 300+ teams wo
 
 
 # 💻 Research Experience
+- *Present*, **GenRobot (简智机器人)**, Research Intern. Research focus: human data transfer and scaling.
 - *2026.10 - Present*, [ABot-M, Alibaba](https://github.com/amap-cvlab/ABot-Manipulation), Research Intern. <img src='images/logos/amap-plane.ico' alt='Amap' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.02 - 2026.09*, [Tongyi Lab, Alibaba (通义实验室)](https://tongyi.aliyun.com/), Research Intern. <img src='images/logos/tongyi.svg' style='height:32px;vertical-align:middle;margin-left:6px'>
 - *2025.12 - 2026.01*, [KAI (超维动力)](https://www.kinetixai.tech/), Research Intern. <img src='images/logos/kai.svg' style='height:20px;vertical-align:middle;margin-left:6px;filter:invert(1)'>
@@ -350,6 +253,7 @@ Two tracks — **Manipulation** and **World Model** — attracting 300+ teams wo
 我的研究方向聚焦于**人形机器人移动操作**与**人类数据规模化**。欢迎通过邮件交流讨论。
 
 # 🔥 最新动态
+- 🎉 加入**简智机器人**担任研究实习生，研究人类数据的迁移与规模化。
 - *2026.10*: &nbsp;📢 **λ₀** 技术报告发布于 arXiv！
 - *2026.09*: &nbsp;📢 **EgoHumanoid-V2** 发布于 arXiv！
 - *2026.05*: &nbsp;🎉 **EgoHumanoid** 被 **RSS 2026** 接收并完整开源。
@@ -499,36 +403,6 @@ Modi Shi<sup>\*</sup>, Li Chen<sup>\*</sup>, **Jin Chen**<sup>\*</sup>, Yuxiang 
 </div>
 
 
-# 🎬 演示
-
-<div class="demo-grid">
-  <figure class="demo-item">
-    <figcaption class="demo-caption">扔垃圾</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/throw-trash.jpg">
-      <source src="images/demos/throw-trash.mp4" type="video/mp4">
-    </video>
-  </figure>
-  <figure class="demo-item">
-    <figcaption class="demo-caption">推椅子</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/push-chair.jpg">
-      <source src="images/demos/push-chair.mp4" type="video/mp4">
-    </video>
-  </figure>
-  <figure class="demo-item">
-    <figcaption class="demo-caption">收玩偶</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/pick-plush.jpg">
-      <source src="images/demos/pick-plush.mp4" type="video/mp4">
-    </video>
-  </figure>
-  <figure class="demo-item">
-    <figcaption class="demo-caption">合上电脑</figcaption>
-    <video class="demo-video" controls muted playsinline preload="metadata" poster="images/demos/close-laptop.jpg">
-      <source src="images/demos/close-laptop.mp4" type="video/mp4">
-    </video>
-  </figure>
-</div>
-
-
 # 🎯 学术服务
 
 <div class='paper-box'>
@@ -548,6 +422,7 @@ Modi Shi<sup>\*</sup>, Li Chen<sup>\*</sup>, **Jin Chen**<sup>\*</sup>, Yuxiang 
 
 
 # 💻 研究经历
+- *目前*, **简智机器人**，研究实习生。研究方向：人类数据的迁移与规模化。
 - *2026.10 - 至今*, [阿里巴巴 ABot-M](https://github.com/amap-cvlab/ABot-Manipulation), 研究实习生。 <img src='images/logos/amap-plane.ico' alt='高德' style='width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-left:6px'>
 - *2026.02 - 2026.09*, [阿里巴巴通义实验室](https://tongyi.aliyun.com/), 研究实习生。 <img src='images/logos/tongyi.svg' style='height:32px;vertical-align:middle;margin-left:6px'>
 - *2025.12 - 2026.01*, [KAI（超维动力）](https://www.kinetixai.tech/), 研究实习生。 <img src='images/logos/kai.svg' style='height:20px;vertical-align:middle;margin-left:6px;filter:invert(1)'>
@@ -651,7 +526,7 @@ function updateNavigationLanguage(lang) {
       link.textContent = labels[text];
     }
   });
-  var sections = ['news', 'publications', 'demos', 'services', 'experience', 'education'];
+  var sections = ['news', 'publications', 'services', 'experience', 'education'];
   var panel = document.querySelector('[data-lang-panel="' + lang + '"]');
   panel.querySelectorAll('h1').forEach(function(heading, index) {
     heading.id = sections[index] + '-' + lang;
@@ -680,14 +555,14 @@ function updateAuthorProfileLanguage(lang) {
   var content = lang === 'zh' ? {
     name: "陈晋 | 花名：晞行",
     bio: "复旦大学与上海创智学院联合培养博士生 | 香港大学 OpenDriveLab 团队",
-    location: "中国，杭州",
+    location: "中国，苏州",
     email: "邮箱",
     github: "GitHub",
     scholar: "谷歌学术"
   } : {
     name: "Jin Chen | Alias: Xixing",
     bio: "PhD student at Fudan University and SII | OpenDriveLab at HKU",
-    location: "Hangzhou, China",
+    location: "Suzhou, China",
     email: "Email",
     github: "Github",
     scholar: "Google Scholar"
