@@ -61,6 +61,7 @@ I am a PhD student jointly affiliated with [Fudan University](https://www.fudan.
 My research interests center on **human data transfer & scaling**. Always happy to chat and exchange ideas — feel free to drop me an email.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Two papers (**EgoHumanoid-V2** and **Towards a General Humanoid Loco-Manipulation Model**) are accepted by **ICLR 2027**!
 - *2026.12*: &nbsp;🎉 Joined **GenRobot.AI (简智机器人)** as a Research Intern for research on human data transfer and scaling.
 - *2026.10*: &nbsp;📢 **λ₀** technical report is on arXiv!
 - *2026.09*: &nbsp;📢 **EgoHumanoid-V2** is on arXiv!
@@ -92,14 +93,14 @@ Lambda-humanoid Team
 </div>
 
 <div class='paper-box'>
-<div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/egohumanoid-v2.jpg' alt="egohumanoid-v2 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/egohumanoid-v2.gif"></div></div>
+<div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/egohumanoid-v2.jpg' alt="egohumanoid-v2 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/egohumanoid-v2.gif"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation](https://opendrivelab.com/EgoHumanoid-V2/)**
 
 **Jin Chen**, Yiming Jiang, Chongyang Xu, Modi Shi, Shijia Peng, Li Chen, Tianyu Li, Mu Xu, Yilun Chen, Steven Hoi, Hongyang Li
 
-*arXiv preprint*, 2026
+*International Conference on Learning Representations (ICLR)*, 2027
 
 [**Project**](https://opendrivelab.com/EgoHumanoid-V2/) \| [**GitHub**](https://github.com/OpenDriveLab/EgoHumanoid-V2) \| [**arXiv**](https://arxiv.org/abs/2609.37181)
 
@@ -109,14 +110,14 @@ Lambda-humanoid Team
 </div>
 
 <div class='paper-box'>
-<div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/lambda0.jpg' alt="lambda0 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/lambda0.gif"></div></div>
+<div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/lambda0.jpg' alt="lambda0 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/lambda0.gif"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining](https://lambdahumanoid.github.io/)**
 
 Chongyang Xu, Zhao Wu, **Jin Chen**, Yiming Jiang, Jinhui Ye, Yuming Jiang, Shifeng Zhang, Ziliang Feng, Mu Xu, Yilun Chen, Li Lu, Steven C. H. Hoi
 
-*arXiv preprint*, 2026
+*International Conference on Learning Representations (ICLR)*, 2027
 
 [**Project**](https://lambdahumanoid.github.io/) \| [**GitHub**](https://github.com/LambdaHumanoid/openlambda) \| [**arXiv**](https://arxiv.org/abs/2610.00438)
 
@@ -253,6 +254,7 @@ Two tracks — **Manipulation** and **World Model** — attracting 300+ teams wo
 我的研究方向聚焦于**人类数据的迁移与规模化**。欢迎通过邮件交流讨论。
 
 # 🔥 最新动态
+- *2026.12*: &nbsp;🎉 两篇论文（**EgoHumanoid-V2** 与 **Towards a General Humanoid Loco-Manipulation Model**）被 **ICLR 2027** 接收。
 - *2026.12*: &nbsp;🎉 加入**简智机器人（GenRobot.AI）**担任研究实习生，研究人类数据的迁移与规模化。
 - *2026.10*: &nbsp;📢 **λ₀** 技术报告发布于 arXiv！
 - *2026.09*: &nbsp;📢 **EgoHumanoid-V2** 发布于 arXiv！
@@ -284,14 +286,14 @@ Lambda-humanoid Team
 </div>
 
 <div class='paper-box'>
-<div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/egohumanoid-v2.jpg' alt="egohumanoid-v2 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/egohumanoid-v2.gif"></div></div>
+<div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/egohumanoid-v2.jpg' alt="egohumanoid-v2 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/egohumanoid-v2.gif"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation](https://opendrivelab.com/EgoHumanoid-V2/)**
 
 **Jin Chen**, Yiming Jiang, Chongyang Xu, Modi Shi, Shijia Peng, Li Chen, Tianyu Li, Mu Xu, Yilun Chen, Steven Hoi, Hongyang Li
 
-*arXiv preprint*, 2026
+*International Conference on Learning Representations (ICLR)*, 2027
 
 [**项目主页**](https://opendrivelab.com/EgoHumanoid-V2/) \| [**GitHub**](https://github.com/OpenDriveLab/EgoHumanoid-V2) \| [**arXiv**](https://arxiv.org/abs/2609.37181)
 
@@ -301,14 +303,14 @@ Lambda-humanoid Team
 </div>
 
 <div class='paper-box'>
-<div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/lambda0.jpg' alt="lambda0 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/lambda0.gif"></div></div>
+<div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/lambda0.jpg' alt="lambda0 research overview" width="100%" loading="lazy" class="lazy-gif" data-gif="images/papers/lambda0.gif"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining](https://lambdahumanoid.github.io/)**
 
 Chongyang Xu, Zhao Wu, **Jin Chen**, Yiming Jiang, Jinhui Ye, Yuming Jiang, Shifeng Zhang, Ziliang Feng, Mu Xu, Yilun Chen, Li Lu, Steven C. H. Hoi
 
-*arXiv preprint*, 2026
+*International Conference on Learning Representations (ICLR)*, 2027
 
 [**项目主页**](https://lambdahumanoid.github.io/) \| [**GitHub**](https://github.com/LambdaHumanoid/openlambda) \| [**arXiv**](https://arxiv.org/abs/2610.00438)
 
